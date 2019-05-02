@@ -18,7 +18,7 @@ For debugging in Zookeeper -
 sh bin/zkCli.sh
 ```
 
-### 2. Start Broker 1 broker(For N brokers, run below command N times.)
+### 2. Start Broker 1 broker(For N brokers, run run.sh N times)
 ```
 git clone git@github.com:hardikrakholiya/mq.git broker
 cd broker
