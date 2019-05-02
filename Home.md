@@ -38,6 +38,7 @@ cd ..
 ```
 git clone git@github.com:hardikrakholiya/mq.git --branch=gateway gateway
 cd gateway
+pip install -r requirements.txt
 python gateway_server.py config.json 
 python controller.py config.json
 ```
