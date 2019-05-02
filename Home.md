@@ -36,19 +36,19 @@ git clone git@github.com:hardikrakholiya/mq.git
 ##### 5. To Subscribe - 
 `python sub_test.py config.json <topic_name>`   
 
-Below are the publisher and subscriber APIs-
-config.json can be updated with the IP and Port of the zookeeper, controller, and gateway.
+##### Below are the publisher and subscriber APIs-
+Config.json can be updated with the IP and Port of the zookeeper, controller, and gateway.
 
-API used for publishing message into a topic- 
-publisher = ga.gateway_api(IP, port, topic)
-    publisher.pub(msg)
+`API used for publishing message into a topic- `
+`publisher = ga.gateway_api(IP, port, topic)`
+    `publisher.pub(msg)`
 
 API used for subscribing to a queue-
-consumer = ga.gateway_api(ip, port, topic)
-    while True:
-        msg = consumer.sub()
-        if msg:
-            print msg
+`consumer = ga.gateway_api(IP, port, topic)`
+    `while True:`
+        `msg = consumer.sub()`
+        `if msg:`
+            `print msg`
 
 
 
