@@ -20,23 +20,21 @@ sh bin/zkCli.sh
 
 ### 2. Start Broker 1 broker(For N brokers, run below command N times.)
 ```
-git clone git@github.com:hardikrakholiya/mq.git
-git checkout gateway
-sh run.sh &  
+git clone git@github.com:hardikrakholiya/mq.git broker
+cd broker
+mvn clean install
+sh run.sh &
+sh run.sh &
+sh run.sh &
+sh run.sh &
+cd ..
 ```
 
 ### 3. Start Gateway and Controller:
-```git clone git@github.com:hardikrakholiya/mq.git
-git checkout gateway
 ```
-
-#### Gateway:  
-```
+git clone git@github.com:hardikrakholiya/mq.git --branch=gateway gateway
+cd gateway
 python gateway_server.py config.json 
-```
-
-#### Controller:   
-```
 python controller.py config.json
 ```
 
