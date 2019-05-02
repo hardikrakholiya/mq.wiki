@@ -2,7 +2,8 @@
 
 ## Steps To Initiate the Cluster - 
 
-To start cluster - `sh init_cluster.sh`
+To start cluster - `sh init_cluster.sh`.
+
 Config.json can be updated with the IP and Port of the zookeeper, controller, and gateway.
 Alternatively, you can manually start the cluster with the below steps.
 
