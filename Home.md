@@ -3,13 +3,19 @@
 ## Steps To Initiate the Cluster - 
 
 To start cluster - `sh init_cluster.sh`
+Config.json can be updated with the IP and Port of the zookeeper, controller, and gateway.
 Alternatively, you can manually start the cluster with the below steps.
 
 ### 1. Start Zookeeper - 
-`cd <zookeeper_directory>`
-`sh bin/zkServer.sh start`
+```
+cd <zookeeper_directory>
+sh bin/zkServer.sh start
+```
+
 For debugging in Zookeeper - 
-`sh bin/zkCli.sh`
+```
+sh bin/zkCli.sh
+```
 
 ### 2. Start Broker 1 broker(For N brokers, run below command N times.)
 ```
@@ -24,21 +30,28 @@ git checkout gateway
 ```
 
 #### Gateway:  
-```python gateway_server.py config.json ```
+```
+python gateway_server.py config.json 
+```
 
 #### Controller:   
-```python controller.py config.json```
+```
+python controller.py config.json
+```
 
 ### For testing the Messaging System:
 
 ##### 4. To Publish - 
-```python pub_test.py config.json <topic_name>```
+```
+python pub_test.py config.json <topic_name>
+```
 
 ##### 5. To Subscribe - 
-```python sub_test.py config.json <topic_name>```
+```
+python sub_test.py config.json <topic_name>
+```
 
 ##### Below are the publisher and subscriber APIs-
-Config.json can be updated with the IP and Port of the zookeeper, controller, and gateway.
 
 API used for publishing message into a topic- 
 ```
