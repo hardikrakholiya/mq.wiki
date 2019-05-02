@@ -1,8 +1,12 @@
 # Welcome to the tinyMQ wiki!
+## Requirements:
+
+1. Java 8
+2. Apache Maven - latest
+3. Python 2.7
+4. ZooKeeper 3.4.x
 
 ## Steps To Initiate the Cluster - 
-
-To start cluster - `sh init_cluster.sh`.
 
 Config.json can be updated with the IP and Port of the zookeeper, controller, and gateway.
 Alternatively, you can manually start the cluster with the below steps.
