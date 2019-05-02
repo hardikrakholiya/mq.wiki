@@ -11,44 +11,49 @@ Alternatively, you can manually start the cluster with the below steps.
 For debugging in Zookeeper - 
 `sh bin/zkCli.sh`
 
-### 2. Start Broker - 
+### 2. Start Broker 1 broker(For N brokers, run below command N times.)
+```
 git clone git@github.com:hardikrakholiya/mq.git
-`sh run1.sh &`    
-`sh run2.sh &` . 
-`sh run3.sh &` . 
-`sh run4.sh &` . 
+git checkout gateway
+sh run.sh &  
+```
 
 ### 3. Start Gateway and Controller:
-`git clone git@github.com:hardikrakholiya/mq.git` . 
-`git checkout gateway` . 
+```git clone git@github.com:hardikrakholiya/mq.git
+git checkout gateway
+```
 
 #### Gateway:  
-`python gateway_server.py config.json ` . 
+```python gateway_server.py config.json ```
 
 #### Controller:   
-`python controller.py config.json` . 
+```python controller.py config.json```
 
 ### For testing the Messaging System:
 
 ##### 4. To Publish - 
-`python pub_test.py config.json <topic_name>` . 
+```python pub_test.py config.json <topic_name>```
 
 ##### 5. To Subscribe - 
-`python sub_test.py config.json <topic_name>`   
+```python sub_test.py config.json <topic_name>```
 
 ##### Below are the publisher and subscriber APIs-
 Config.json can be updated with the IP and Port of the zookeeper, controller, and gateway.
 
-`API used for publishing message into a topic- `
-`publisher = ga.gateway_api(IP, port, topic)`
-    `publisher.pub(msg)`
+API used for publishing message into a topic- 
+```
+publisher = ga.gateway_api(IP, port, topic)
+    publisher.pub(msg)
+```
 
 API used for subscribing to a queue-
-`consumer = ga.gateway_api(IP, port, topic)`
-    `while True:`
-        `msg = consumer.sub()`
-        `if msg:`
-            `print msg`
+```
+consumer = ga.gateway_api(IP, port, topic)
+    while True:
+        msg = consumer.sub()
+        if msg:
+            print msg
+```
 
 
 
